@@ -1,7 +1,7 @@
 {
   "dealership": "Sunshine Mountain Ford Lincoln Ltd",
-  "generated_at": "2026-11-18T14:42:25",
-  "vehicle_count": 163,
+  "generated_at": "2026-12-09T18:08:12",
+  "vehicle_count": 169,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -76,6 +76,30 @@
       "vin": "1FTER4LR7SLE51988",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/5ea82ef407da.html",
       "condition": "used"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FA6P8R05T5503883",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/6100ded48d43.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTFW3L83TFB47989",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/63846c2ff300.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTFW3L83TFB47989",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/b671e5da063a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTFW3L83TFB47989",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/77806b2d7059.html",
+      "condition": "new"
     },
     {
       "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
@@ -495,33 +519,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN9TRE49788",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/6100ded48d43.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Bronco Sport Outer Banks",
-      "vin": "3FMCR9CN3TRE38672",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/63846c2ff300.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN2TRE86469",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/b671e5da063a.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford Bronco Sport Badlands",
       "vin": "3FMCR9DA9TRE86916",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/a18e9dc898b7.html",
@@ -585,15 +582,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN5TRF21988",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/77806b2d7059.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford Bronco Sport Outer Banks",
       "vin": "3FMCR9CN0TRF37711",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/c38fe31784c3.html",
@@ -633,6 +621,15 @@
       "name": "2026 Ford Bronco Sport Big Bend",
       "vin": "3FMCR9BN7TRF32586",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/eec68e11bc2f.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford Bronco Sport Badlands",
+      "vin": "3FMCR9DAXTRF41809",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/7047a8466e72.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
@@ -1278,6 +1275,15 @@
       "condition": "new"
     },
     {
+      "name": "2026 Ford Mustang Mach-E Premium",
+      "vin": "3FMTK3S54TMA30309",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/ef961e88bf34.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new"
+    },
+    {
       "name": "2026 Ford Mustang Dark Horse",
       "vin": "1FA6P8R0XT5502633",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/e80588f8f105.html",
@@ -1359,6 +1365,24 @@
       "condition": "new"
     },
     {
+      "name": "2026 Ford Ranger XLT",
+      "vin": "1FTER4HH5TLE61940",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/d45990a48c7a.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford Ranger XLT",
+      "vin": "1FTER4HP4TLE63914",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/cc9b445d2556.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new"
+    },
+    {
       "name": "2026 Ford Super Duty F-750 Straight Frame REGULAR CAB DOCK HGT",
       "vin": "1FDXF7DX5TDF02752",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/1922c724c5f2.html",
@@ -1413,12 +1437,30 @@
       "condition": "new"
     },
     {
+      "name": "2027 Ford F-150 LARIAT",
+      "vin": "1FTFW5L57VFA28864",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/1a7e51641220.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new"
+    },
+    {
       "name": "2027 Ford Super Duty F-750 Straight Frame REGULAR CAB DOCK HGT",
       "vin": "1FDYF7DX0VDF00818",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/9f7928181867.html",
       "year": 2027,
       "make": "Ford",
       "model": "Super Duty",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Ford Transit Long 148",
+      "vin": "1FTBW9C85VKA23847",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/fac8c0b832ea.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Transit",
       "condition": "new"
     }
   ]
