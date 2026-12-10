@@ -1,7 +1,7 @@
 {
   "dealership": "Sunshine Mountain Ford Lincoln Ltd",
-  "generated_at": "2026-12-09T18:08:12",
-  "vehicle_count": 169,
+  "generated_at": "2026-12-10T01:48:28",
+  "vehicle_count": 183,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -73,8 +73,74 @@
     },
     {
       "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FT8X3BA3REF40531",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/2632e10d2355.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/771eb8d9f6c0.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/411063b631f5.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/6bd34f2d1c71.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/94239d587e02.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/e6ebd971b32c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FT8X3BA3REF40531",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/c12830bfe5a3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/4499a90f9e9b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/7a0f36f1aa0d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/d38a2a1f730d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
       "vin": "1FTER4LR7SLE51988",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/5ea82ef407da.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FT8X3BA3REF40531",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/e078025d7788.html",
       "condition": "used"
     },
     {
@@ -132,6 +198,15 @@
       "condition": "new"
     },
     {
+      "name": "2015 Ford Fiesta SE",
+      "vin": "3FADP4EJ3FM194346",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cc632b9383a8.html",
+      "year": 2015,
+      "make": "Ford",
+      "model": "Fiesta",
+      "condition": "used"
+    },
+    {
       "name": "2015 Nissan Pathfinder SL",
       "vin": "5N1AR2MMXFC654784",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/78dea1aaa7fb.html",
@@ -156,6 +231,15 @@
       "year": 2017,
       "make": "Chevrolet",
       "model": "Suburban",
+      "condition": "used"
+    },
+    {
+      "name": "2017 Ford Escape Titanium",
+      "vin": "1FMCU9J92HUE60490",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/a4c2bdfd288f.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "Escape",
       "condition": "used"
     },
     {
@@ -186,30 +270,21 @@
       "condition": "used"
     },
     {
-      "name": "2018 Ram 1500 Tradesman",
-      "vin": "1C6RR7FM6JS356501",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/7a0f36f1aa0d.html",
-      "year": 2018,
-      "make": "Ram",
-      "model": "1500",
-      "condition": "used"
-    },
-    {
-      "name": "2018 Volkswagen Tiguan Trendline",
-      "vin": "3VV0B7AX6JM155800",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/e078025d7788.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used"
-    },
-    {
       "name": "2019 Ford EcoSport SE",
       "vin": "MAJ3S2GEXKC273801",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cf4a9d44fa27.html",
       "year": 2019,
       "make": "Ford",
       "model": "EcoSport",
+      "condition": "used"
+    },
+    {
+      "name": "2019 Lincoln Nautilus Select",
+      "vin": "2LMPJ8K95KBL62560",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/3d17eb842a1b.html",
+      "year": 2019,
+      "make": "Lincoln",
+      "model": "Nautilus",
       "condition": "used"
     },
     {
@@ -231,6 +306,15 @@
       "condition": "used"
     },
     {
+      "name": "2021 Chevrolet Colorado 4WD Z71",
+      "vin": "1GCPTDE19M1120989",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/9bb7869b9a31.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "used"
+    },
+    {
       "name": "2021 Ford Bronco Sport Base",
       "vin": "3FMCR9A66MRA24945",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/f147b09b52e2.html",
@@ -249,12 +333,12 @@
       "condition": "used"
     },
     {
-      "name": "2021 Lincoln Corsair Reserve",
-      "vin": "5LMCJ2D99MUL25056",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/771eb8d9f6c0.html",
+      "name": "2021 Mercedes-Benz GLA AMG GLA 35",
+      "vin": "W1N4N5BB9MJ311742",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/05bf3b665149.html",
       "year": 2021,
-      "make": "Lincoln",
-      "model": "Corsair",
+      "make": "Mercedes-Benz",
+      "model": "GLA",
       "condition": "used"
     },
     {
@@ -273,24 +357,6 @@
       "year": 2022,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Ram 1500 Classic Express",
-      "vin": "3C6RR7KG7NG242889",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/4499a90f9e9b.html",
-      "year": 2022,
-      "make": "Ram",
-      "model": "1500 Classic",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Ram 1500 Laramie",
-      "vin": "1C6SRFJT6NN204913",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/d38a2a1f730d.html",
-      "year": 2022,
-      "make": "Ram",
-      "model": "1500",
       "condition": "used"
     },
     {
@@ -315,6 +381,15 @@
       "name": "2023 Ford Bronco Sport Big Bend",
       "vin": "3FMCR9B66PRD82064",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/6ca9ebf26d86.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9B66PRE09599",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/431c0fd706c9.html",
       "year": 2023,
       "make": "Ford",
       "model": "Bronco Sport",
@@ -348,21 +423,12 @@
       "condition": "used"
     },
     {
-      "name": "2023 Lincoln Nautilus Reserve",
-      "vin": "2LMPJ8K95PBL10563",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/6bd34f2d1c71.html",
-      "year": 2023,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "used"
-    },
-    {
-      "name": "2023 Lincoln Nautilus Reserve",
-      "vin": "2LMPJ8KP5PBL10500",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/94239d587e02.html",
-      "year": 2023,
-      "make": "Lincoln",
-      "model": "Nautilus",
+      "name": "2024 Ford Bronco Sport Heritage",
+      "vin": "3FMCR9G66RRE59155",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/1a9e1e801204.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Bronco Sport",
       "condition": "used"
     },
     {
@@ -375,9 +441,36 @@
       "condition": "used"
     },
     {
+      "name": "2024 Ford Mustang Mach-E Select",
+      "vin": "3FMTK1SU5RMA41243",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/afec0d880aac.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "used"
+    },
+    {
       "name": "2024 Ford Super Duty F-350 SRW Platinum",
       "vin": "1FT8W3BT6REC26229",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/a00078a5095a.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Ford Super Duty F-350 SRW XLT",
+      "vin": "1FT8W3BTXREE80087",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/7e681e1736ec.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Ford Super Duty F-350 SRW XL",
+      "vin": "1FT8X3BA3REF40531",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/f7950495d604.html",
       "year": 2024,
       "make": "Ford",
       "model": "Super Duty",
@@ -408,6 +501,24 @@
       "year": 2024,
       "make": "Ford",
       "model": "Transit Cargo",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Lincoln Corsair Premiere",
+      "vin": "5LMCJ1DA6RUL17220",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/1d1077ac6c54.html",
+      "year": 2024,
+      "make": "Lincoln",
+      "model": "Corsair",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Mazda CX-50 GT w/Turbo",
+      "vin": "7MMVABDY7RN175859",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/b3211aad8692.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-50",
       "condition": "used"
     },
     {
@@ -456,30 +567,12 @@
       "condition": "used"
     },
     {
-      "name": "2025 Lincoln Corsair Reserve",
-      "vin": "5LMCJ2DA5SUL21058",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/411063b631f5.html",
+      "name": "2025 GMC Sierra 3500HD Denali",
+      "vin": "1GT4UWEYXSF100176",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/a21e32cbb858.html",
       "year": 2025,
-      "make": "Lincoln",
-      "model": "Corsair",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Lincoln Nautilus Premiere",
-      "vin": "5LMPJ8JA1SJ915317",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/e6ebd971b32c.html",
-      "year": 2025,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Nissan Frontier PRO-4X",
-      "vin": "1N6ED1FK9SN603444",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/c12830bfe5a3.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Frontier",
+      "make": "GMC",
+      "model": "Sierra 3500HD",
       "condition": "used"
     },
     {
@@ -1401,21 +1494,21 @@
       "condition": "used"
     },
     {
-      "name": "2026 Kia Seltos EX",
-      "vin": "KNDEUCAA8T7884798",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/2632e10d2355.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used"
-    },
-    {
       "name": "2026 Mazda CX-70 PHEV Signature",
       "vin": "JM3KJEHA8T1205412",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/fb04bf906b27.html",
       "year": 2026,
       "make": "Mazda",
       "model": "CX-70 PHEV",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Ram 3500 Tradesman",
+      "vin": "3C63R3CLXTG278552",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/dcf71cb1f2a5.html",
+      "year": 2026,
+      "make": "Ram",
+      "model": "3500",
       "condition": "used"
     },
     {
