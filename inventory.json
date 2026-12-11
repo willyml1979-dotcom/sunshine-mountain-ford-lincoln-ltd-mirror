@@ -1,7 +1,7 @@
 {
   "dealership": "Sunshine Mountain Ford Lincoln Ltd",
-  "generated_at": "2026-12-10T01:48:28",
-  "vehicle_count": 183,
+  "generated_at": "2026-12-10T21:22:53",
+  "vehicle_count": 184,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -165,6 +165,42 @@
       "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
       "vin": "1FTFW3L83TFB47989",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/77806b2d7059.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FA6P8R05T5503883",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/eec68e11bc2f.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTFW3L83TFB47989",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/526c6bd0081e.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FA6P8R05T5503883",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/b06ca764d9ea.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FA6P8R05T5503883",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/3ca51d67fc41.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FA6P8R05T5503883",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/1b6947fa7f2f.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTFW3L83TFB47989",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/129a7f1e29a0.html",
       "condition": "new"
     },
     {
@@ -711,15 +747,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN7TRF32586",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/eec68e11bc2f.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford Bronco Sport Badlands",
       "vin": "3FMCR9DAXTRF41809",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/7047a8466e72.html",
@@ -757,38 +784,11 @@
     },
     {
       "name": "2026 Ford Bronco Big Bend",
-      "vin": "1FMEE7BH7TLB57073",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/526c6bd0081e.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Bronco Badlands",
-      "vin": "1FMEE9BP9TLB59801",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/b06ca764d9ea.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Bronco Big Bend",
       "vin": "1FMDE7BH3TLB80989",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/1d63ccbaa8d7.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Explorer Platinum",
-      "vin": "1FMUK8HH9TGB84544",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/3ca51d67fc41.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
       "condition": "new"
     },
     {
@@ -804,15 +804,6 @@
       "name": "2026 Ford Explorer ST-Line",
       "vin": "1FMUK8KH2TGC36816",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/ed454a0f776d.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Explorer ST-Line",
-      "vin": "1FMUK8KH2TGC35469",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/1b6947fa7f2f.html",
       "year": 2026,
       "make": "Ford",
       "model": "Explorer",
@@ -1179,15 +1170,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford F-150 STX",
-      "vin": "1FTEX2LP0TKE70320",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/129a7f1e29a0.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford F-150 XLT",
       "vin": "1FTFW3L89TKF51922",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/7018d90ed63a.html",
@@ -1218,6 +1200,15 @@
       "name": "2026 Ford F-150 XL",
       "vin": "1FTEX1KP0TKF38773",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/45f3f99f1d41.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford F-150 XLT",
+      "vin": "1FTFW3LD8TFA33970",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/new/607d79f12d1f.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
