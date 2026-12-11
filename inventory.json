@@ -1,14 +1,50 @@
 {
   "dealership": "Sunshine Mountain Ford Lincoln Ltd",
-  "generated_at": "2026-12-10T21:22:53",
-  "vehicle_count": 184,
+  "generated_at": "2026-12-11T01:51:33",
+  "vehicle_count": 185,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
       "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
-      "vin": "1FTER4LR7SLE51988",
+      "vin": "1FT8X3BA3REF40531",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/647289840b50.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/90a9f0564e43.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cf904963408c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/851251bcc3e9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FT8X3BA3REF40531",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/f147b09b52e2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/6ca9ebf26d86.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cf4a9d44fa27.html",
       "condition": "used"
     },
     {
@@ -21,6 +57,12 @@
       "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
       "vin": "1FTER4LR7SLE51988",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/486dcea9767c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/538f77539d7f.html",
       "condition": "used"
     },
     {
@@ -38,7 +80,19 @@
     {
       "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
       "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/39cbc111b9d7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/fc568d052b92.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Sunshine Mountain Ford Lincoln in Nanaimo",
+      "vin": "1FTER4LR7SLE51988",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/47d610a99fcb.html",
       "condition": "used"
     },
     {
@@ -234,6 +288,15 @@
       "condition": "new"
     },
     {
+      "name": "2013 Ford Explorer XLT",
+      "vin": "1FM5K8D82DGB59660",
+      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/06f649b59218.html",
+      "year": 2013,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "used"
+    },
+    {
       "name": "2015 Ford Fiesta SE",
       "vin": "3FADP4EJ3FM194346",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cc632b9383a8.html",
@@ -252,39 +315,12 @@
       "condition": "used"
     },
     {
-      "name": "2017 Chevrolet Spark LT",
-      "vin": "KL8CD6SA2HC810646",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cf904963408c.html",
-      "year": 2017,
-      "make": "Chevrolet",
-      "model": "Spark",
-      "condition": "used"
-    },
-    {
-      "name": "2017 Chevrolet Suburban Premier",
-      "vin": "1GNSKJKC0HR225744",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/851251bcc3e9.html",
-      "year": 2017,
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "condition": "used"
-    },
-    {
       "name": "2017 Ford Escape Titanium",
       "vin": "1FMCU9J92HUE60490",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/a4c2bdfd288f.html",
       "year": 2017,
       "make": "Ford",
       "model": "Escape",
-      "condition": "used"
-    },
-    {
-      "name": "2018 Ford F-150 XLT",
-      "vin": "1FTEW1EP4JKE89833",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/538f77539d7f.html",
-      "year": 2018,
-      "make": "Ford",
-      "model": "F-150",
       "condition": "used"
     },
     {
@@ -303,15 +339,6 @@
       "year": 2018,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "used"
-    },
-    {
-      "name": "2019 Ford EcoSport SE",
-      "vin": "MAJ3S2GEXKC273801",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/cf4a9d44fa27.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "EcoSport",
       "condition": "used"
     },
     {
@@ -351,39 +378,12 @@
       "condition": "used"
     },
     {
-      "name": "2021 Ford Bronco Sport Base",
-      "vin": "3FMCR9A66MRA24945",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/f147b09b52e2.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used"
-    },
-    {
-      "name": "2021 Ford F-150 LARIAT",
-      "vin": "1FTFW1ED8MFC55895",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/39cbc111b9d7.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used"
-    },
-    {
       "name": "2021 Mercedes-Benz GLA AMG GLA 35",
       "vin": "W1N4N5BB9MJ311742",
       "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/05bf3b665149.html",
       "year": 2021,
       "make": "Mercedes-Benz",
       "model": "GLA",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Ford F-150 XLT",
-      "vin": "1FTFW1E52NKD47053",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/47d610a99fcb.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
       "condition": "used"
     },
     {
@@ -402,24 +402,6 @@
       "year": 2022,
       "make": "Toyota",
       "model": "Tacoma",
-      "condition": "used"
-    },
-    {
-      "name": "2023 Cadillac Escalade 4WD Premium Luxury Platinum",
-      "vin": "1GYS4DKL9PR349864",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/90a9f0564e43.html",
-      "year": 2023,
-      "make": "Cadillac",
-      "model": "Escalade",
-      "condition": "used"
-    },
-    {
-      "name": "2023 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9B66PRD82064",
-      "url": "https://willyml1979-dotcom.github.io/sunshine-mountain-ford-lincoln-ltd-mirror/used/6ca9ebf26d86.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "Bronco Sport",
       "condition": "used"
     },
     {
